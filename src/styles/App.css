@@ -1,0 +1,58 @@
+/* ---------------------------------------------------------
+   1. GRID LAYOUT
+   --------------------------------------------------------- */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* ---------------------------------------------------------
+   2. CARD COMPONENT
+   --------------------------------------------------------- */
+.card {
+  display: block;
+  overflow: hidden;
+  
+  background: white;
+  color: inherit;
+  text-decoration: none;
+  
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.card__flag {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 1rem;
+}
+
+.card__name {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+/* ---------------------------------------------------------
+   3. STATUS MESSAGES
+   --------------------------------------------------------- */
+.home__status {
+  padding: 2rem;
+  text-align: center;
+  color: #666;
+}
+
+.home__status--error {
+  color: #dc2626; /* Slightly more modern "red" than the keyword */
+}
