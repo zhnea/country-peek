@@ -1,58 +1,54 @@
-/* ---------------------------------------------------------
-   1. GRID LAYOUT
-   --------------------------------------------------------- */
-.cards-grid {
+.country-page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.country-page__layout {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 2rem;
-  padding: 2rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
 }
 
-/* ---------------------------------------------------------
-   2. CARD COMPONENT
-   --------------------------------------------------------- */
-.card {
-  display: block;
-  overflow: hidden;
-  
-  background: white;
-  color: inherit;
-  text-decoration: none;
-  
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-
-  &:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
-  }
-}
-
-.card__flag {
+.country-page__flag {
   width: 100%;
-  height: 160px;
-  object-fit: cover;
+  border-radius: 8px;
 }
 
-.card__body {
-  padding: 1rem;
-}
-
-.card__name {
-  margin-bottom: 0.5rem;
+.country-page__name {
+  font-size: 24px;
   font-weight: bold;
 }
 
-/* ---------------------------------------------------------
-   3. STATUS MESSAGES
-   --------------------------------------------------------- */
-.home__status {
-  padding: 2rem;
-  text-align: center;
-  color: #666;
+.country-page__official {
+  color: gray;
 }
 
-.home__status--error {
-  color: #dc2626; /* Slightly more modern "red" than the keyword */
+.country-page__details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 20px;
+}
+
+.border-badge {
+  display: inline-block;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.page-status {
+  padding: 20px;
+}
+
+.page-status--error {
+  color: red;
 }
